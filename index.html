@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEIRO Premium Borsa</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div id="auth-screen">
+            <h1 class="glow">NEIRO SATIN AL</h1>
+            <p class="sub-glow">Premium Kripto Platformu</p>
+            
+            <div class="box">
+                <input type="text" id="username" placeholder="Kullanıcı Adı">
+                <input type="password" id="password" placeholder="Şifre">
+                <button onclick="login()" class="gold-btn">GİRİŞ YAP</button>
+                <button onclick="register()" class="outline-btn">ÜYE OL</button>
+                <p id="msg"></p>
+            </div>
+        </div>
+
+        <div id="wallet-screen" class="hidden">
+            <div class="top-bar">
+                <span id="user-role">Kullanıcı</span>
+                <button onclick="logout()" class="small-btn">ÇIKIŞ</button>
+            </div>
+
+            <div class="gold-card">
+                <p>TOPLAM BAKİYE</p>
+                <h1 id="balance">0.00 NEIRO</h1>
+            </div>
+
+            <div class="box">
+                <h3>YATIRIM YAP (SOL)</h3>
+                <div id="qrcode" style="display:flex; justify-content:center; margin:15px 0;"></div>
+                <input type="text" id="my-address" readonly>
+                <button onclick="copyAddr()" class="small-gold-btn">ADRESİ KOPYALA</button>
+                <hr style="border-color:#333; margin:15px 0;">
+                <input type="number" id="amount" placeholder="Yatırılan SOL Miktarı">
+                <button onclick="deposit()" class="gold-btn">ÖDEMEYİ ONAYLA</button>
+                <p id="status"></p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
